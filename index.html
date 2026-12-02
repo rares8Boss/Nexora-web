@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nexora Browser - Official Website</title>
+    <meta name="description" content="Descarcă Nexora Browser pentru Windows.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #080d18;
+            color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 8%;
+            border-bottom: 1px solid #1c2940;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #55aaff;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: #c5d5e9;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.2s;
+        }
+
+        nav a:hover {
+            color: #55aaff;
+        }
+
+        main {
+            text-align: center;
+            padding: 110px 20px 90px;
+        }
+
+        .icon {
+            font-size: 75px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 56px;
+            margin-bottom: 18px;
+        }
+
+        h1 span {
+            color: #55aaff;
+        }
+
+        .description {
+            color: #a9bad0;
+            font-size: 18px;
+            line-height: 1.7;
+            max-width: 620px;
+            margin: 0 auto 35px;
+        }
+
+        .download {
+            display: inline-block;
+            background: #1687ff;
+            color: white;
+            padding: 18px 38px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.2s;
+            box-shadow: 0 5px 25px #1687ff35;
+        }
+
+        .download:hover {
+            background: #0069d9;
+            transform: translateY(-3px);
+        }
+
+        .info {
+            margin-top: 22px;
+            color: #8193aa;
+            font-size: 14px;
+        }
+
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            padding: 40px 8%;
+        }
+
+        .feature {
+            background: #111c2e;
+            border: 1px solid #23344e;
+            border-radius: 15px;
+            padding: 30px;
+            width: 270px;
+            transition: 0.2s;
+        }
+
+        .feature:hover {
+            transform: translateY(-5px);
+            border-color: #1687ff;
+        }
+
+        .feature h2 {
+            color: #55aaff;
+            margin-bottom: 14px;
+            font-size: 21px;
+        }
+
+        .feature p {
+            color: #a9bad0;
+            line-height: 1.6;
+        }
+
+        .about {
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .about h2 {
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
+
+        .about p {
+            color: #a9bad0;
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #657991;
+            border-top: 1px solid #1c2940;
+            margin-top: 50px;
+            line-height: 1.8;
+        }
+
+        footer a {
+            color: #55aaff;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 39px;
+            }
+
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            main {
+                padding-top: 75px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">NEXORA</div>
+
+        <nav>
+            <a href="#">Acasă</a>
+            <a href="#features">Caracteristici</a>
+            <a href="#about">Despre</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="icon">🌐</div>
+
+        <h1>Discover <span>Nexora</span></h1>
+
+        <p class="description">
+            O experiență de navigare modernă, simplă și intuitivă.
+            Descoperă internetul cu Nexora Browser!
+        </p>
+
+        <a class="download"
+           href="https://raw.githubusercontent.com/rares8Boss/Nexora-web/refs/heads/main/Nexora_Installer.zip"
+           download="Nexora_Installer.zip">
+            ⬇ Download Nexora Browser
+        </a>
+
+        <p class="info">
+            Windows 10 / 11 · Installer ZIP
+        </p>
+    </main>
+
+    <section class="features" id="features">
+
+        <div class="feature">
+            <h2>⚡ Rapid</h2>
+            <p>
+                Navighează pe internet cu o interfață
+                simplă și intuitivă.
+            </p>
+        </div>
+
+        <div class="feature">
+            <h2>🔒 Simplu</h2>
+            <p>
+                Instrumentele esențiale de navigare,
+                într-un singur loc.
+            </p>
+        </div>
+
+        <div class="feature">
+            <h2>💻 Modern</h2>
+            <p>
+                Un design modern, creat pentru
+                utilizarea de zi cu zi.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="about" id="about">
+        <h2>Despre Nexora</h2>
+
+        <p>
+            Nexora Browser este un browser pentru Windows,
+            creat pentru o experiență de navigare simplă
+            și accesibilă.
+        </p>
+    </section>
+
+    <footer>
+        © 2026 Nexora. All rights reserved.
+        <br>
+        <a href="http://nexora.duckdns.org">
+            nexora.duckdns.org
+        </a>
+    </footer>
+
+</body>
+</html>
